@@ -47,9 +47,9 @@
 |Image|
 |**Name**| Vaishnavi Tiwari|
 |----|-----|
-|**Address**| |
+|**Address**| Tiwari nivas moratagi,dist-vijayapur |
 |**Email**| 01fe23bci086@kletech.ac.in|
-|**Interests**| |
-|**Special Skills**| |
+|**Interests**| computer skills, enterprise software |
+|**Special Skills**| Research & creativity|
 |**Github**| https://github.com/01fe23bci086|
 |**LinkedIn**| |
