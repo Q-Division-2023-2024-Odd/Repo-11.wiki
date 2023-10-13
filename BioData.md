@@ -20,3 +20,36 @@
 | **Special Skills** |C , C++|
 | **GitHub** | www.github.com/SparshSunilNaik |
 | **LinkedIn** |https://www.linkedin.com/in/sparsh-naik-032362267?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app  |
+
+### Student-3
+|Image|
+|**Name**| Geeta Biradar|
+|----|-----|
+|**Address**| |
+|**Email**| 01fe23bcs282@kletech.ac.in
+|**Interests**| |
+|**Special Skills**| |
+|**Github**| https://github.com/GeetaBiradar63|
+|**LinkedIn**| |
+
+### Student-4
+|Image|
+|**Name**| Preeti P S|
+|----|-----|
+|**Address**| |
+|**Email**| 01fe23@kletech.ac.in
+|**Interests**| |
+|**Special Skills**| |
+|**Github**| https://github.com/preetips95|
+|**LinkedIn**| |
+
+### Student-5
+|Image|
+|**Name**| Vaishnavi Tiwari|
+|----|-----|
+|**Address**| |
+|**Email**| 01fe23bci086@kletech.ac.in|
+|**Interests**| |
+|**Special Skills**| |
+|**Github**| https://github.com/01fe23bci086|
+|**LinkedIn**| |
