@@ -4,7 +4,7 @@
 |**Name**| Rishi P Kulkarni|
 |----|-----|
 |**Address**| RajivNagar, Vidya Nagar, Hubli
-|**Email**| 01fe23bci088@kletch.ac.in|
+|**Email**| 01fe23bci088@kletech.ac.in|
 |**Interests**|  Exploring AI Engineering, Emerging Technologies |
 | **Special Skills** |Eagerness to Learn, Critical Thinking, Problem-Solving, Team Collaboration and leadership|
 | **GitHub** | https://github.com/rishhcoder |
