@@ -53,4 +53,4 @@
 |**Interests**| computer skills, enterprise software |
 |**Special Skills**| Research & creativity|
 |**Github**| https://github.com/01fe23bci086|
-|**LinkedIn**| |
+|**LinkedIn**| https://in.linkedin.com/in/vaishnavi-tiwari-541079296 |
