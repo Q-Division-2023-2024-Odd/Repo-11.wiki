@@ -1,9 +1,10 @@
 # Biodata
 ### Student-1
-|Image| 
+![Image](https://media.licdn.com/dms/image/D5603AQGlB66DdBnu5Q/profile-displayphoto-shrink_800_800/0/1689789694103?e=1702512000&v=beta&t=8gKl2plQNyTHcvhOOL5MYtqjihy-02OP-QFbUwjNPg0)
+
 |**Name**| Rishi P Kulkarni|
 |----|-----|
-|**Address**| RajivNagar, Vidya Nagar, Hubli
+|**Address**| H no. 116, RajivNagar, Vidya Nagar, Hubli
 |**Email**| 01fe23bci088@kletech.ac.in|
 |**Interests**|  Exploring AI Engineering, Emerging Technologies |
 | **Special Skills** |Eagerness to Learn, Critical Thinking, Problem-Solving, Team Collaboration and leadership|
@@ -33,15 +34,15 @@
 |**LinkedIn**| |
 
 ### Student-4
-|Image|
+|**Image**|
 |**Name**| Preeti P S|
 |----|-----|
-|**Address**| |
-|**Email**| 01fe23@kletech.ac.in
-|**Interests**| |
-|**Special Skills**| |
+|**Address**| Vilas nilaya, 2nd cross buddha nagar, chikodi, dist-belgaum |
+|**Email**| 01fe23bec281@kletech.ac.in|
+|**Interests**| Crafting, Gardening |
+|**Special Skills**| Communication and Time management skills |
 |**Github**| https://github.com/preetips95|
-|**LinkedIn**| |
+|**LinkedIn**| https://www.linkedin.com/in/preeti-sollapure-94952b296 |
 
 ### Student-5
 |Image|
