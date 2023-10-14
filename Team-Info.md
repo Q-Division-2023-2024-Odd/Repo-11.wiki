@@ -1,9 +1,9 @@
 # Team Information
 ### Student-1
-![Image](https://media.licdn.com/dms/image/D5603AQGlB66DdBnu5Q/profile-displayphoto-shrink_800_800/0/1689789694103?e=1702512000&v=beta&t=8gKl2plQNyTHcvhOOL5MYtqjihy-02OP-QFbUwjNPg0)
 
+|**Image**|<img src="https://github.com/Q-Division-2023-2024-Odd/Repo-11/assets/146354680/055273d1-8148-4bc9-8a65-0cb5803bac62" width="300" height="300" />|
+|------|------|
 |**Name**| Rishi P Kulkarni|
-|----|-----|
 |**Address**| H no. 116, RajivNagar, Vidya Nagar, Hubli
 |**Email**| 01fe23bci088@kletech.ac.in|
 |**Interests**|  Exploring AI Engineering, Emerging Technologies, Playing and Watching Cricket |
